@@ -1,0 +1,14 @@
+Subject: Urgent Action Required – Account Verification Needed
+
+Dear User,
+
+We detected unusual activity on your account.
+For your safety, access will be limited unless you verify your information.
+
+Verify your account within 24 hours using the link below:
+http://account-security-check[.]com
+
+Failure to complete verification may result in account suspension.
+
+Regards,
+Account Security Team
